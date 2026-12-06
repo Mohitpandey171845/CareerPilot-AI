@@ -4,3 +4,5 @@ __pycache__/
 .venv/
 venv/
 *.pyc
+.vscode/
+data/sample_resume.pdf
